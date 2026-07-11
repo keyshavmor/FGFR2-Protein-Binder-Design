@@ -1,0 +1,62 @@
+{
+  "mode": "sprint",
+  "num_backbones": 2,
+  "hotspots": [
+    "A166",
+    "A169",
+    "A284",
+    "A285",
+    "A252",
+    "A251"
+  ],
+  "crop": "results/prepared/fgfr2_1djs_hotspot_crop_24A.pdb",
+  "target_residue_range": [
+    154,
+    355
+  ],
+  "target_residue_segments": [
+    [
+      154,
+      161
+    ],
+    [
+      163,
+      182
+    ],
+    [
+      187,
+      188
+    ],
+    [
+      190,
+      217
+    ],
+    [
+      219,
+      234
+    ],
+    [
+      238,
+      264
+    ],
+    [
+      275,
+      292
+    ],
+    [
+      309,
+      328
+    ],
+    [
+      339,
+      355
+    ]
+  ],
+  "binder_length_range": [
+    10,
+    50
+  ],
+  "checkpoint_found": "model_store/rfdiffusion/Complex_base_ckpt.pt",
+  "command": "\"${PYTHON_BIN}\" external/RFdiffusion/scripts/run_inference.py inference.input_pdb=results/prepared/fgfr2_1djs_hotspot_crop_24A.pdb inference.output_prefix=results/rfdiffusion_backbones/fgfr2_hotspot inference.num_designs=2 'contigmap.contigs=[A154-161/A163-182/A187-188/A190-217/A219-234/A238-264/A275-292/A309-328/A339-355/0 10-50]' 'ppi.hotspot_res=[A166,A169,A284,A285,A252,A251]' denoiser.noise_scale_ca=0.5 denoiser.noise_scale_frame=0.5 inference.ckpt_override_path=model_store/rfdiffusion/Complex_base_ckpt.pt",
+  "dry_run": true
+}

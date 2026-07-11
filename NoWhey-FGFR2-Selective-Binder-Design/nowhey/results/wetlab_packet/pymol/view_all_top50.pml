@@ -1,0 +1,3 @@
+hide everything
+run results/wetlab_packet/pymol/top_001_fgfr2_hotspot_mock_000_mpnn_01.pml
+run results/wetlab_packet/pymol/top_002_fgfr2_hotspot_mock_000_mpnn_02.pml

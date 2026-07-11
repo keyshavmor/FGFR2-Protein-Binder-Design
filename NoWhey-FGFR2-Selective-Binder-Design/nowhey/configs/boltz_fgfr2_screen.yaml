@@ -1,0 +1,6 @@
+enabled_by_default: false
+top_n: 25
+run_pairs:
+  - fgfr2
+  - fgfr1
+

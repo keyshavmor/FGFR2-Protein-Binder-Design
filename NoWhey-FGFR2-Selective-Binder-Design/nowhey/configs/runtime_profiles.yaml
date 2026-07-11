@@ -1,0 +1,11 @@
+runtime_profile_24gb_sprint:
+  rfdiffusion_minutes_per_backbone_range: [0.5, 2.0]
+  proteinmpnn_minutes_per_100_sequences_range: [1, 5]
+  fgfr2_colabfold_fast_minutes_per_complex_range: [1.0, 4.0]
+  fgfr1_colabfold_fast_minutes_per_complex_range: [1.0, 4.0]
+  final_rescore_minutes_per_complex_range: [4.0, 12.0]
+recommendations:
+  setup_not_complete_backbones: 100
+  ready_backbones: 200
+  fast_known_stack_backbones: 300
+

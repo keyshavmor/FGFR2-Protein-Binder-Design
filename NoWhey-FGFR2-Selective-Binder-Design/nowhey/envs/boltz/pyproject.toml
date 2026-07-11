@@ -1,0 +1,6 @@
+[project]
+name = "nowhey-boltz-env"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["boltz[cuda]"]
+

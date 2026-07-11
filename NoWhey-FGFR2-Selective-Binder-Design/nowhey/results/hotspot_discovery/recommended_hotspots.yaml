@@ -1,0 +1,12 @@
+default_hotspots:
+  - A166
+  - A169
+  - A284
+expanded_hotspots:
+  - A166
+  - A169
+  - A284
+  - A285
+  - A252
+  - A251
+rfdiffusion_hotspot_res: [A166,A169,A284,A285,A252,A251]

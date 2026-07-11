@@ -1,0 +1,19 @@
+{
+  "stage": "top50_packet",
+  "status": "exported_finished_design",
+  "rank": 2,
+  "design_id": "fgfr2_hotspot_mock_000_mpnn_02",
+  "final_selectivity_score": "-14.05",
+  "fgfr2_ipsae": "0.7500",
+  "fgfr2_interface_pae_median": "5.0",
+  "fgfr2_hotspot_total_heavy_atom_contacts": "31",
+  "fgfr2_hotspot_166_contacts": "0",
+  "fgfr2_hotspot_169_contacts": "31",
+  "fgfr2_hotspot_284_contacts": "0",
+  "fgfr1_ipsae": "0.0000",
+  "fgfr1_total_interface_heavy_atom_contacts": "0",
+  "peptide_filter_pass": "",
+  "peptide_filter_reasons": "",
+  "fasta_path": "results/wetlab_packet/fastas/rank_002_fgfr2_hotspot_mock_000_mpnn_02.fasta",
+  "pymol_script_path": "results/wetlab_packet/pymol/top_002_fgfr2_hotspot_mock_000_mpnn_02.pml"
+}

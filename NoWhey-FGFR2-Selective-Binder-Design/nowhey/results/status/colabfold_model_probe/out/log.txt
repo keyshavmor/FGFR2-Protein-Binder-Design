@@ -1,0 +1,12 @@
+2026-07-11 02:09:13,456 Running colabfold 1.6.1
+2026-07-11 02:11:11,825 Failed to extract font properties from /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf: Can not load face (unknown file format; error code 0x2)
+2026-07-11 02:11:12,021 generated new fontManager
+2026-07-11 02:11:12,349 Running on GPU
+2026-07-11 02:11:12,406 Found 2 citations for tools or databases
+2026-07-11 02:11:12,406 Query 1/1: tiny_probe (length 29)
+2026-07-11 02:12:09,747 alphafold2_ptm_model_1_seed_000 recycle=0 pLDDT=69.6 pTM=0.244
+2026-07-11 02:12:30,188 alphafold2_ptm_model_1_seed_000 recycle=1 pLDDT=69.6 pTM=0.245 tol=0.607
+2026-07-11 02:12:30,188 alphafold2_ptm_model_1_seed_000 took 69.1s (1 recycles)
+2026-07-11 02:12:30,195 reranking models by 'plddt' metric
+2026-07-11 02:12:30,195 rank_001_alphafold2_ptm_model_1_seed_000 pLDDT=69.6 pTM=0.245
+2026-07-11 02:12:30,622 Done

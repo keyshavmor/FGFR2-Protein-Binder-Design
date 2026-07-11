@@ -1,0 +1,22 @@
+project:
+  name: nowhey_fgfr2_fgfr1_selective_binder_pipeline
+  target: FGFR2
+  offtarget: FGFR1
+  target_pdb: 1DJS.pdb
+  offtarget_pdb: 1EVT.pdb
+  target_chain: A
+  manual_hotspots:
+    - chain: A
+      resi: 166
+      resn: LEU
+      label: A166
+    - chain: A
+      resi: 169
+      resn: VAL
+      label: A169
+    - chain: A
+      resi: 284
+      resn: ALA
+      label: A284
+  final_top_n: 50
+

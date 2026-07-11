@@ -1,0 +1,25 @@
+peptide_design_protocol:
+  binder_type: peptide/protein-mini-binder
+  min_length: 10
+  max_length: 50
+  recommended_length: 10-50
+  designed_chain: binder_only
+  receptor_chains_fixed: true
+  suggested_construct: N-term His6 tag + TEV site + designed binder
+
+hard_filters:
+  canonical_amino_acids_only: true
+  hard_min_residue_length: 10
+  max_unpaired_cys: 0
+  max_hydrophobic_run: 5
+  max_abs_net_charge: 8
+  max_single_residue_repeat_run: 5
+  min_sequence_complexity: 0.12
+  hard_max_residue_length: 50
+
+warning_filters:
+  max_gly_fraction: 0.22
+  max_pro_fraction: 0.18
+  max_aromatic_fraction: 0.25
+  min_charged_fraction: 0.08
+  flag_possible_n_linked_glycosylation_motif: true

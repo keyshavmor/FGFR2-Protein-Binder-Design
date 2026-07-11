@@ -1,0 +1,14 @@
+entities:
+  - protein:
+      id: C
+      sequence: 30..50
+
+  - file:
+      path: 1DJS.cif
+      include:
+        - chain:
+            id: A
+      binding_types:
+        - chain:
+            id: A
+            binding: 199,201,203

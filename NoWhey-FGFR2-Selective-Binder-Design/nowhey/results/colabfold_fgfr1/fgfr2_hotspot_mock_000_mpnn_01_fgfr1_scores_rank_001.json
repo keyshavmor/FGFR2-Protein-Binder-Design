@@ -1,0 +1,7 @@
+{
+  "iptm": 0.21,
+  "ptm": 0.45,
+  "plddt_mean": 72.0,
+  "interface_pae_median": 18.0,
+  "pdb_path": "results/colabfold_fgfr1/fgfr2_hotspot_mock_000_mpnn_01_fgfr1_unrelaxed_rank_001.pdb"
+}

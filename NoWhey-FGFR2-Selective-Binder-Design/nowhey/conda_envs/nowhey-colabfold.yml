@@ -1,0 +1,19 @@
+name: nowhey-colabfold
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=2.2
+  - pandas>=2.3
+  - biopython>=1.87
+  - pdbfixer
+  - kalign2
+  - hhsuite
+  - mmseqs2
+  - openmm
+  - pip:
+      - "colabfold[alphafold]>=1.6.1"
+      - "jax[cuda12]==0.5.3"

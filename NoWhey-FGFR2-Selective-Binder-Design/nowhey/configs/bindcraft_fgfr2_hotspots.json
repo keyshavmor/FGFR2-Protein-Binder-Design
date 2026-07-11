@@ -1,0 +1,7 @@
+{
+  "enabled_by_default": false,
+  "route": "optional_rescue",
+  "target": "results/prepared/fgfr2_1djs_hotspot_crop_24A.pdb",
+  "hotspots": ["A166", "A169", "A284"]
+}
+

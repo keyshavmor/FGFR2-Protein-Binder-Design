@@ -1,0 +1,46 @@
+# Python and editor caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Local virtual environments and package/build products
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Local runtime logs and scratch work
+logs/
+work/
+tmp/
+*.log
+nohup.out
+*.tmp
+!**/results/**/*.log
+
+# Downloadable model weights, checkpoints, and third-party source checkouts
+# Result folders are intentionally not ignored; the hackathon result artifacts
+# are part of this repository's record.
+**/model_store/*/**
+!**/model_store/README.md
+!**/model_store/*/.gitkeep
+**/external/*
+!**/external/README.md
+**/checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Tool-specific caches generated during local GPU/model runs
+.protenix_cache/
+.torch_ext/
+.cache/
+wandb/
+lightning_logs/

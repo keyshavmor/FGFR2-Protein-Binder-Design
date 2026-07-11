@@ -1,0 +1,3 @@
+design_id,screen,json_path,pdb_path,iptm,ptm,plddt_mean,interface_pae_median
+fgfr2_hotspot_mock_000_mpnn_01,fgfr1,results/colabfold_fgfr1/fgfr2_hotspot_mock_000_mpnn_01_fgfr1_scores_rank_001.json,results/colabfold_fgfr1/fgfr2_hotspot_mock_000_mpnn_01_fgfr1_unrelaxed_rank_001.pdb,0.21,0.45,72.0,18.0
+fgfr2_hotspot_mock_000_mpnn_02,fgfr1,results/colabfold_fgfr1/fgfr2_hotspot_mock_000_mpnn_02_fgfr1_scores_rank_001.json,results/colabfold_fgfr1/fgfr2_hotspot_mock_000_mpnn_02_fgfr1_unrelaxed_rank_001.pdb,0.22,0.45,72.0,18.0

@@ -1,0 +1,2 @@
+backbone_id,pdb_path,manual_hotspots_within_6A,contacts_all_3_manual_hotspots,geometry_prefilter_pass
+fgfr2_hotspot_mock_000,results/rfdiffusion_backbones/fgfr2_hotspot_mock_000.pdb,,,

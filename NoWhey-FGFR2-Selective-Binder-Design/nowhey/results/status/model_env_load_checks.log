@@ -1,0 +1,65 @@
+NoWhey model environment load checks
+root=/home/mandalorian/ETH/Bioinformatics/FGFR2-Protein-Binder-Design/NoWhey-FGFR2-Selective-Binder-Design/nowhey
+conda=/home/mandalorian/anaconda3/bin/conda
+
+== orchestrator/receptor prep (nowhey-orchestrator) ==
+PASS: orchestrator/receptor prep imports/load probe
+Bio 1.87
+numpy 2.4.6
+pandas 3.0.3
+
+== RFdiffusion (nowhey-rfdiffusion) ==
+PASS: RFdiffusion imports/load probe
+torch 2.2.1 cuda False
+dgl 2.1.0+cu121 graph_device cpu
+numpy 1.26.4
+checkpoint_keys ['config_dict', 'final_state_dict', 'model_state_dict']
+PASS: RFdiffusion source: external/RFdiffusion/scripts/run_inference.py
+PASS: RFdiffusion checkpoint: model_store/rfdiffusion/Complex_base_ckpt.pt
+
+== ProteinMPNN (nowhey-proteinmpnn) ==
+PASS: ProteinMPNN imports/load probe
+<stdin>:4: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+
+torch 2.5.1
+numpy 2.2.6
+cuda False
+checkpoint_keys ['model_state_dict', 'noise_level', 'num_edges']
+PASS: ProteinMPNN source: external/ProteinMPNN/protein_mpnn_run.py
+PASS: ProteinMPNN soluble weights: model_store/proteinmpnn/soluble_model_weights/v_48_020.pt
+
+== ColabFold/AF2-Multimer (nowhey-colabfold) ==
+PASS: ColabFold/AF2-Multimer imports/load probe
+colabfold import OK
+jax 0.5.3 backend cpu devices [CpuDevice(id=0)]
+probe_output results/status/colabfold_model_probe/out/tiny_probe_scores_rank_001_alphafold2_ptm_model_1_seed_000.json
+PASS: ColabFold params: model_store/colabfold/params
+
+== IPSAE (nowhey-ipsae) ==
+PASS: IPSAE imports/load probe
+numpy 2.4.6
+ipsae example OK
+PASS: IPSAE source: external/IPSAE/ipsae.py
+
+== ranking/reporting (nowhey-reports) ==
+PASS: ranking/reporting imports/load probe
+numpy 2.4.6
+pandas 3.0.3
+
+== optional Boltz cross-check (nowhey-boltz) ==
+PASS: optional Boltz cross-check imports/load probe
+Usage: boltz [OPTIONS] COMMAND [ARGS]...
+
+  Boltz.
+
+Options:
+  --help  Show this message and exit.
+
+Commands:
+  predict  Run predictions with Boltz.
+boltz import OK
+torch 2.13.0+cu130 cuda False
+numba cache dir ready
+
+Summary: 13 passed, 0 failed
+Log: /home/mandalorian/ETH/Bioinformatics/FGFR2-Protein-Binder-Design/NoWhey-FGFR2-Selective-Binder-Design/nowhey/results/status/model_env_load_checks.log

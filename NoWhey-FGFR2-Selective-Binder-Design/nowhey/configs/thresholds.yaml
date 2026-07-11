@@ -1,0 +1,49 @@
+positive_fgfr2:
+  ipsae_target: 1.0
+  min_ipsae_elite: 0.85
+  min_ipsae_keep: 0.70
+
+  interface_pae_target: 0.0
+  max_interface_pae_median_elite: 5.0
+  max_interface_pae_median_keep: 10.0
+  hard_reject_interface_pae_median: 10.0
+
+  hotspot_residues:
+    - A166
+    - A169
+    - A284
+
+  min_hotspot_total_contacts_elite: 15
+  min_hotspot_total_contacts_keep: 8
+  require_all_3_hotspots_elite: true
+  require_at_least_2_hotspots_keep: true
+
+  min_total_interface_contacts_keep: 25
+  prefer_high_fgf_footprint_overlap: true
+  max_clash_count_keep: 3
+
+negative_fgfr1:
+  max_ipsae_elite: 0.10
+  max_ipsae_keep: 0.25
+
+  desired_interface_pae_median_min: 15.0
+  acceptable_interface_pae_median_min: 10.0
+
+  max_total_contacts_elite: 3
+  max_total_contacts_keep: 8
+
+  reject_if_contacts_ge_and_pae_le:
+    contacts: 8
+    pae_median: 10.0
+
+  reject_if_contacts_ge: 20
+  reject_if_ipsae_ge: 0.25
+
+wetlab_quality:
+  min_binder_plddt_mean: 80
+  min_interface_plddt_mean: 75
+  max_unpaired_cys: 0
+  max_hydrophobic_run: 5
+  min_length: 10
+  max_length: 50
+  recommended_length: 10-50

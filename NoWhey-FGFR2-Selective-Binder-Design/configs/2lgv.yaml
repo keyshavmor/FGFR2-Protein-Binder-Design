@@ -1,0 +1,54 @@
+# Target spec: PDB 2LGV — RBX1 RING domain (E3 ubiquitin ligase, RING-box 1).
+#
+# Source: RCSB PDB 2LGV (solution NMR, 20 models). Chain A covers RBX1 residues
+# 12-108 with a 4-residue GGGG cloning linker prepended; PDB residue IDs run
+# 9–108. Three zinc ions occupy the canonical RING cross-brace.
+#
+# Indexing in this file is 1-based into the 100-residue `target_sequence` below.
+# Mapping to PDB residue ID:  pdb_resid = seq_position + 8.
+name: 2LGV
+template_path: data/templates/2lgv.pdb
+binder_length_range: [20, 50]
+notes: |
+  Per-residue contact weights:
+    - 2.0 for E2 / GLMN-binding RING faces (epitope of interest)
+    - 1.0 for hinge / free-surface residues
+    - 0.0 for the GGGG cloning linker, the Cullin-binding face,
+      and zinc-buried residues.
+
+  Zinc coordination (PDB LINK records → 1-indexed sequence positions):
+    Zn1 (PDB Zn 109): C42 C45 H80 C83  → 34, 37, 72, 75
+    Zn2 (PDB Zn 110): C53 C56 C68 H82  → 45, 48, 60, 74
+    Zn3 (PDB Zn 111): C75 H77 C94 D97  → 67, 69, 86, 89
+
+target_sequence: >
+  GGGGTNSGAGKKRFEVKKSNASAQSAWDIVVDNCAICRNHIMDLCIECQA
+  NQASATSEECTVAWGVCNHAFHFHCISRWLKTRQVCPLDNREWEFQKYGH
+
+contact_weights:
+  default: 1.0
+  ranges:
+    - {start: 1,  end: 12, weight: 0.0}    # GGGG linker + N-terminal residues
+    - {start: 13, end: 30, weight: 1.0}    # pre-RING surface
+    - {start: 31, end: 50, weight: 2.0}    # RING N-half (E2 face, Zn1/Zn2 region)
+    - {start: 51, end: 65, weight: 0.0}    # Cullin-binding face
+    - {start: 66, end: 90, weight: 2.0}    # RING C-half (central Trp / E2 face)
+    - {start: 91, end: 100, weight: 1.0}   # C-terminal surface
+    # Zinc-coordinating side-chains are buried; force their epitope weight to 0.
+    - {start: 34, end: 34, weight: 0.0}    # C42  → Zn1
+    - {start: 37, end: 37, weight: 0.0}    # C45  → Zn1
+    - {start: 45, end: 45, weight: 0.0}    # C53  → Zn2
+    - {start: 48, end: 48, weight: 0.0}    # C56  → Zn2
+    - {start: 60, end: 60, weight: 0.0}    # C68  → Zn2
+    - {start: 67, end: 67, weight: 0.0}    # C75  → Zn3
+    - {start: 69, end: 69, weight: 0.0}    # H77  → Zn3
+    - {start: 72, end: 72, weight: 0.0}    # H80  → Zn1
+    - {start: 74, end: 74, weight: 0.0}    # H82  → Zn2
+    - {start: 75, end: 75, weight: 0.0}    # C83  → Zn1
+    - {start: 86, end: 86, weight: 0.0}    # C94  → Zn3
+    - {start: 89, end: 89, weight: 0.0}    # D97  → Zn3
+
+ions:
+  - element: Zn
+    count: 3
+    coordinating: [34, 37, 45, 48, 60, 67, 69, 72, 74, 75, 86, 89]

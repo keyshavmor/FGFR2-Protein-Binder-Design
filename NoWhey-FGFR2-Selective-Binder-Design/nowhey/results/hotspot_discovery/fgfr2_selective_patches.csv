@@ -1,0 +1,2 @@
+patch_id,hotspots,manual_hotspots_included,residue_count,mean_selective_hotspot_score,recommended_for_rfdiffusion
+patch_001,"A166,A169,A284,A285,A252,A251","A166,A169,A284",12,0.7373,true

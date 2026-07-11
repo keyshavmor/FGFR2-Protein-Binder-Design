@@ -1,0 +1,10 @@
+weights_priority:
+  - soluble_model_weights/v_48_020.pt
+  - vanilla_model_weights/v_48_020.pt
+  - vanilla_model_weights/v_48_030.pt
+sampling_temperatures: [0.1, 0.2, 0.3]
+sequences_per_backbone:
+  sprint: 4
+  standard: 8
+  production: 12
+

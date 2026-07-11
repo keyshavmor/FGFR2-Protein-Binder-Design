@@ -1,0 +1,65 @@
+{
+  "fgfr2": {
+    "full_clean": "results/prepared/fgfr2_1djs_full_clean.pdb",
+    "receptor_clean": "results/prepared/fgfr2_1djs_receptor_clean.pdb",
+    "receptor_chain": "A",
+    "chain_residue_counts": {
+      "A": 202,
+      "B": 134
+    },
+    "receptor_sequence": "TLEPEGAPYWTNTEKEKRLHAVPAANTVKFRCPAGGNPPTRWLKNGKEFKQEHRIGGYKVRNQHWSLIESVVPSDKGNYTCVVENEYGSINHTYHLDVVERSPHRPILQAGLPANASTVVGGDVEFVCKVYSDAQPHIQWIKHVEKPYLKVLKAAGVNTTDKEIEVLYIRNVTFEDAGEYTCLAGNSIGISFHSAWLTVLPA",
+    "receptor_sequence_length": 202,
+    "receptor_chainA_clean": "results/prepared/fgfr2_1djs_receptor_chainA_clean.pdb"
+  },
+  "fgfr1": {
+    "full_clean": "results/prepared/fgfr1_1evt_full_clean.pdb",
+    "receptor_clean": "results/prepared/fgfr1_1evt_receptor_clean.pdb",
+    "receptor_chain": "A",
+    "chain_residue_counts": {
+      "A": 131,
+      "B": 131,
+      "C": 191,
+      "D": 192
+    },
+    "receptor_sequence": "YKKPKLLYCSNGGHFLRILPDGTVDGTRDRSDQHIQLQLSAESVGEVYIKSTETGQYLAMDTDGLLYGSQTPNEECLFLERLEENHYNTYISKKHAEKNWFVGLKKNGSCKRGPRTHYGQKAILFLPLPVS",
+    "receptor_sequence_length": 131
+  },
+  "hotspots_validated": [
+    {
+      "chain": "A",
+      "resi": 166,
+      "resn": "LEU",
+      "label": "A166"
+    },
+    {
+      "chain": "A",
+      "resi": 169,
+      "resn": "VAL",
+      "label": "A169"
+    },
+    {
+      "chain": "A",
+      "resi": 284,
+      "resn": "ALA",
+      "label": "A284"
+    }
+  ],
+  "hotspot_crops": {
+    "crop_18A": {
+      "path": "results/prepared/fgfr2_1djs_hotspot_crop_18A.pdb",
+      "residue_count": 128,
+      "residue_range": [
+        156,
+        353
+      ]
+    },
+    "crop_24A": {
+      "path": "results/prepared/fgfr2_1djs_hotspot_crop_24A.pdb",
+      "residue_count": 156,
+      "residue_range": [
+        154,
+        355
+      ]
+    }
+  }
+}

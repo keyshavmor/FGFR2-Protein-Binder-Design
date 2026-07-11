@@ -1,0 +1,3 @@
+design_id,fgfr2_total_interface_heavy_atom_contacts,fgfr2_interface_residue_count,fgfr2_interface_pae_median,fgfr2_interface_pae_p10,fgfr2_interface_pae_p90,fgfr2_binder_plddt_mean,fgfr2_interface_plddt_mean,fgfr2_clash_count,fgfr2_hotspot_166_contacts,fgfr2_hotspot_169_contacts,fgfr2_hotspot_284_contacts,fgfr2_hotspot_total_heavy_atom_contacts,fgfr2_all_3_hotspots_contacted,fgfr2_at_least_2_hotspots_contacted,fgfr2_unique_binder_residues_contacting_hotspots,fgfr2_fgf_footprint_overlap_count
+fgfr2_hotspot_mock_000_mpnn_01,213,7,4.5,,,88.0,88.000,,0,40,0,40,false,false,14,
+fgfr2_hotspot_mock_000_mpnn_02,148,6,5.0,,,88.0,88.000,,0,31,0,31,false,false,10,

@@ -1,0 +1,11 @@
+name: nowhey-ipsae
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=2.4
+  - pandas>=3.0
+  - biopython>=1.87
+  - scipy>=1.17

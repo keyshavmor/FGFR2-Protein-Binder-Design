@@ -1,0 +1,8 @@
+fgfr2:
+  pdb: 1DJS.pdb
+  receptor_chain_preference: A
+  manual_hotspots: [A166, A169, A284]
+fgfr1:
+  pdb: 1EVT.pdb
+  receptor_chain_preference: A
+

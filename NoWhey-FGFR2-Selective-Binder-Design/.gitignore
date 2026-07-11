@@ -1,0 +1,20 @@
+# Generated local outputs and caches
+outputs/
+.venv/
+.protenix_cache/
+.torch_ext/
+__pycache__/
+*.py[cod]
+
+# NoWhey generated runtime artifacts. Results are intentionally not ignored.
+nowhey/logs/
+nowhey/work/
+nowhey/no-whey-pipeline.log
+nowhey/model_store/*/**
+nowhey/external/*
+!nowhey/model_store/README.md
+!nowhey/model_store/*/.gitkeep
+!nowhey/external/README.md
+
+# Stage-local UV environments can be recreated from nowhey/envs/*/pyproject.toml
+nowhey/envs/*/.venv/

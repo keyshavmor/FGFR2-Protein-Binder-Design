@@ -1,0 +1,44 @@
+[project]
+name = "protein-design"
+version = "0.1.0"
+description = "Differentiable binder hallucination pipeline (Protenix + SolubleMPNN + reseeding + early termination)"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "pyyaml>=6.0",
+    "biotite>=0.40",
+    "tqdm>=4.66",
+    "pandas>=2.2",
+    "pyarrow>=15.0",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+real = [
+    # Real Protenix is installed from git separately:
+    #   uv pip install "git+https://github.com/bytedance/Protenix.git"
+    # SolubleMPNN weights live under third_party/ProteinMPNN/soluble_model_weights/
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.5",
+]
+
+[project.scripts]
+pd-hallucinate = "protein_design.cli:hallucinate"
+pd-train-classifier = "protein_design.cli:train_classifier"
+pd-target-from-pdb = "protein_design.pdb_to_target:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/protein_design"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

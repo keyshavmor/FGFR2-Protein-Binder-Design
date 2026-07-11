@@ -1,0 +1,62 @@
+[env.orchestrator]
+python = "3.11"
+path = "envs/orchestrator"
+purpose = "pipeline orchestration, PDB parsing, metrics, reports"
+dependencies = [
+  "biopython>=1.84",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "pandas>=2.2",
+  "pyyaml>=6.0",
+  "typer>=0.12",
+  "rich>=13.7",
+  "loguru>=0.7",
+  "tqdm>=4.66",
+  "networkx>=3.2",
+  "matplotlib>=3.8",
+  "openpyxl>=3.1",
+  "gemmi>=0.6",
+  "biotite>=0.41"
+]
+
+[env.pesto]
+python = "3.10"
+path = "envs/pesto"
+purpose = "PeSTo interface probability inference"
+dependencies = ["numpy", "scipy", "pandas", "biopython", "torch", "torchvision"]
+
+[env.rfdiffusion]
+python = "3.11"
+path = "envs/rfdiffusion"
+purpose = "RFdiffusion hotspot-guided binder backbone generation"
+dependencies = ["numpy<2", "scipy", "pandas", "biopython", "torch", "dgl==1.1.3", "torchdata==0.7.1", "hydra-core", "omegaconf", "e3nn", "pyrsistent"]
+
+[env.proteinmpnn]
+python = "3.10"
+path = "envs/proteinmpnn"
+purpose = "ProteinMPNN inverse-folding sequence design"
+dependencies = ["numpy", "scipy", "biopython", "torch", "tqdm"]
+
+[env.colabfold]
+python = "3.11"
+path = "envs/colabfold"
+purpose = "ColabFold/AF2-Multimer complex prediction"
+dependencies = ["colabfold[alphafold]", "jax[cuda12]", "openmm"]
+
+[env.ipsae]
+python = "3.11"
+path = "envs/ipsae"
+purpose = "official ipSAE and fallback interface scoring"
+dependencies = ["numpy", "pandas", "biopython"]
+
+[env.boltz]
+python = "3.11"
+path = "envs/boltz"
+purpose = "optional Boltz-2 independent cross-check"
+dependencies = ["boltz[cuda]"]
+
+[env.reports]
+python = "3.11"
+path = "envs/reports"
+purpose = "top-50 packet, FASTA, PyMOL scripts, summaries"
+dependencies = ["pandas", "numpy", "biopython", "openpyxl", "jinja2", "pyyaml"]

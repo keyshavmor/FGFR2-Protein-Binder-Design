@@ -1,0 +1,15 @@
+name: nowhey-orchestrator
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=2.4
+  - scipy>=1.17
+  - pandas>=3.0
+  - pyyaml>=6.0
+  - biopython>=1.87
+  - matplotlib>=3.11
+  - pip:
+      - "biotite>=1.6"

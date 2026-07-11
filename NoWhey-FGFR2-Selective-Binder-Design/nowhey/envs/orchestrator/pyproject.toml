@@ -1,0 +1,6 @@
+[project]
+name = "nowhey-orchestrator-env"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["biopython>=1.84", "numpy>=1.26", "scipy>=1.11", "pandas>=2.2", "pyyaml>=6.0", "typer>=0.12", "rich>=13.7", "loguru>=0.7", "tqdm>=4.66", "networkx>=3.2", "matplotlib>=3.8", "openpyxl>=3.1", "gemmi>=0.6", "biotite>=0.41"]
+

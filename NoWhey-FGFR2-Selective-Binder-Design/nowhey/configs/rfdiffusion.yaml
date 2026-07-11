@@ -1,0 +1,14 @@
+default_hotspots: [A166, A169, A284]
+max_hotspots: 6
+binder_length:
+  sprint: [10, 50]
+  standard: [10, 50]
+  production: [10, 50]
+  strict50: [10, 50]
+denoiser:
+  noise_scale_ca: 0.5
+  noise_scale_frame: 0.5
+checkpoint_priority:
+  - Complex_base_ckpt.pt
+  - Complex_Fold_base_ckpt.pt
+  - Base_ckpt.pt
